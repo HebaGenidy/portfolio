@@ -1,26 +1,26 @@
 {
   "files": {
-    "main.css": "/HebaGenidy/portfolio/static/css/main.1e04300b.css",
-    "main.js": "/HebaGenidy/portfolio/static/js/main.79dbb1dc.js",
-    "static/js/453.b05d8aa5.chunk.js": "/HebaGenidy/portfolio/static/js/453.b05d8aa5.chunk.js",
-    "static/media/Basatha.png": "/HebaGenidy/portfolio/static/media/Basatha.96acfdcc45518eb79adf.png",
-    "static/media/Shopilo.png": "/HebaGenidy/portfolio/static/media/Shopilo.59736cc820b2fb1f490f.png",
-    "static/media/Mongez.png": "/HebaGenidy/portfolio/static/media/Mongez.790b92f0b0c0ea07617f.png",
-    "static/media/css.png": "/HebaGenidy/portfolio/static/media/css.0a7a651b6e53de1eb28d.png",
-    "static/media/Protofoilo.png": "/HebaGenidy/portfolio/static/media/Protofoilo.1ca0baa0b7d07ed82f56.png",
-    "static/media/store.png": "/HebaGenidy/portfolio/static/media/store.fa82dedcc6158c51f889.png",
-    "static/media/bg-light.png": "/HebaGenidy/portfolio/static/media/bg-light.bac0efb485244a522981.png",
-    "static/media/W3.png": "/HebaGenidy/portfolio/static/media/W3.96a39c7d3b1386882705.png",
-    "static/media/background.png": "/HebaGenidy/portfolio/static/media/background.553128ac827d741f0270.png",
-    "static/media/crypto.png": "/HebaGenidy/portfolio/static/media/crypto.87f907d5cd0c4df7bb41.png",
-    "static/media/image.jpg": "/HebaGenidy/portfolio/static/media/image.1012165b0880656d154e.jpg",
-    "index.html": "/HebaGenidy/portfolio/index.html",
-    "main.1e04300b.css.map": "/HebaGenidy/portfolio/static/css/main.1e04300b.css.map",
-    "main.79dbb1dc.js.map": "/HebaGenidy/portfolio/static/js/main.79dbb1dc.js.map",
-    "453.b05d8aa5.chunk.js.map": "/HebaGenidy/portfolio/static/js/453.b05d8aa5.chunk.js.map"
+    "main.css": "/portfolio/static/css/main.7df2c94b.css",
+    "main.js": "/portfolio/static/js/main.3bfaee82.js",
+    "static/js/453.b05d8aa5.chunk.js": "/portfolio/static/js/453.b05d8aa5.chunk.js",
+    "static/media/Basatha.png": "/portfolio/static/media/Basatha.96acfdcc45518eb79adf.png",
+    "static/media/Shopilo.png": "/portfolio/static/media/Shopilo.59736cc820b2fb1f490f.png",
+    "static/media/Mongez.png": "/portfolio/static/media/Mongez.790b92f0b0c0ea07617f.png",
+    "static/media/css.png": "/portfolio/static/media/css.0a7a651b6e53de1eb28d.png",
+    "static/media/Protofoilo.png": "/portfolio/static/media/Protofoilo.1ca0baa0b7d07ed82f56.png",
+    "static/media/store.png": "/portfolio/static/media/store.fa82dedcc6158c51f889.png",
+    "static/media/bg-light.png": "/portfolio/static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/W3.png": "/portfolio/static/media/W3.96a39c7d3b1386882705.png",
+    "static/media/background.png": "/portfolio/static/media/background.553128ac827d741f0270.png",
+    "static/media/crypto.png": "/portfolio/static/media/crypto.87f907d5cd0c4df7bb41.png",
+    "static/media/image.jpg": "/portfolio/static/media/image.1012165b0880656d154e.jpg",
+    "index.html": "/portfolio/index.html",
+    "main.7df2c94b.css.map": "/portfolio/static/css/main.7df2c94b.css.map",
+    "main.3bfaee82.js.map": "/portfolio/static/js/main.3bfaee82.js.map",
+    "453.b05d8aa5.chunk.js.map": "/portfolio/static/js/453.b05d8aa5.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.1e04300b.css",
-    "static/js/main.79dbb1dc.js"
+    "static/css/main.7df2c94b.css",
+    "static/js/main.3bfaee82.js"
   ]
 }

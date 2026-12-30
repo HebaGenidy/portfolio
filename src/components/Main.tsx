@@ -19,7 +19,7 @@ function Main() {
             <a href="https://linkedin.com/in/heba-mohamed-5b829a2a4" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
           </div>
           <h1>Heba Mohamed</h1>
-          <p>Frontend Developer</p>
+          <p>Data Analyst</p>
           <div className="mobile_social_icons">
             <a href="https://github.com/HebaGenidy" target="_blank" rel="noreferrer"><GitHubIcon/></a>
             <a href="https://linkedin.com/in/heba-mohamed-5b829a2a4" target="_blank" rel="noreferrer"><LinkedInIcon/></a>

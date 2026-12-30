@@ -1,59 +1,62 @@
 import React from "react";
 import Mongez from '../assets/images/Mongez.png';
-import Shopilo from '../assets/images/Shopilo.png';
-import Basatha from '../assets/images/Basatha.png';
-import crypto from '../assets/images/crypto.png';
-import Protofoilo from '../assets/images/Protofoilo.png';
-import store from '../assets/images/store.png';
-import W3 from '../assets/images/W3.png';
-import css from '../assets/images/css.png';
+import Bank from '../assets/images/Bank.png';
+import Restaurant from '../assets/images/Restaurant.png';
+import NileWave from '../assets/images/Nilewave.png';
+import Lotus from '../assets/images/Lotus.png';
+import Walmart from '../assets/images/Walmart.png';
+
 // @ts-ignore
 import '../assets/styles/Project.scss';
+
 function Project() {
     return(
     <div className="projects-container" id="projects">
         <h1>Personal Projects</h1>
         <div className="projects-grid">
+
+            {/* 1. Power BI Project 1 */}
+            <div className="project">
+                <a href="https://github.com/HebaGenidy/powerbi-czech-bank-credit-risk-dashboard.git" target="_blank" rel="noreferrer"><img src={Bank} className="zoom" alt="thumbnail" width="100%"/></a>
+                <a href="https://github.com/HebaGenidy/powerbi-czech-bank-credit-risk-dashboard.git" target="_blank" rel="noreferrer"><h2>Czech Bank Financial & Credit Risk Intelligence Dashboard</h2></a>
+                <p>Designed a 4-page interactive Power BI executive dashboard analyzing over 1M+ banking transactions, 5,369 clients, and 682 issued loans to evaluate portfolio liquidity (197.2M CZK net cash flow), customer behavior, and loan default risk (11.1% default rate). Architected a multi-table Star Schema data model via Power Query ETL pipelines and wrote custom DAX measures alongside custom HTML/CSS KPI cards to highlight high-risk borrower segments and support credit policy decisions.</p>
+            </div>
+
+            {/* 2. Power BI Project 2 */}
+            <div className="project">
+                <a href="https://github.com/HebaGenidy/powerbi-urbanbite-restaurant-performance-dashboard.git" target="_blank" rel="noreferrer"><img src={Restaurant} className="zoom" alt="thumbnail" width="100%"/></a>
+                <a href="https://github.com/HebaGenidy/powerbi-urbanbite-restaurant-performance-dashboard.git" target="_blank" rel="noreferrer"><h2>UrbanBite Multi-Branch Restaurant Performance Dashboard</h2></a>
+                <p>Built an interactive Power BI dashboard tracking 20.41M in revenue, 12.03M gross profit (59.0% margin), and 40,945 customer orders across 6 UrbanBite restaurant branches (2024–2025). Engineered dynamic DAX KPIs to benchmark branch profitability, order channels (Dine-In, Delivery, Takeaway), peak seasonal demand (July–August), and top-performing menu categories, delivering actionable recommendations to optimize branch operations and maximize net revenue.</p>
+            </div>
+
+            {/* 3. Excel Project 1 */}
+            <div className="project">
+                <a href="https://github.com/HebaGenidy/nilewave-marketing-campaign-analysis.git" target="_blank" rel="noreferrer"><img src={NileWave} className="zoom" alt="thumbnail" width="100%"/></a>
+                <a href="https://github.com/HebaGenidy/nilewave-marketing-campaign-analysis.git" target="_blank" rel="noreferrer"><h2>NileWave Multi-Channel Marketing Performance Dashboard</h2></a>
+                <p>Analyzed 811 real-world digital marketing campaigns across 6 acquisition channels (Jan 2024 – Jun 2025), evaluating 17.87M EGP in ad spend against 76.12M EGP in generated revenue and 117,472 conversions. Developed custom DAX measures (4.26 ROAS, 3.26 ROI, 152.11 EGP CPA, CVR) and interactive Excel slicers by campaign type and target audience to pinpoint high-ROI channels (Email at 11.55 ROI) and guide marketing budget reallocation.</p>
+            </div>
+
+            {/* 4. Excel Project 2 */}
+            <div className="project">
+                <a href="https://github.com/HebaGenidy/e-commerce-executive-analytics-dashboard.git" target="_blank" rel="noreferrer"><img src={Lotus} className="zoom" alt="thumbnail" width="100%"/></a>
+                <a href="https://github.com/HebaGenidy/e-commerce-executive-analytics-dashboard.git" target="_blank" rel="noreferrer"><h2>Lotus Cart E-Commerce Marketing Payback & Logistics Dashboard</h2></a>
+                <p>Consolidated 24 monthly e-commerce order files (39,743 records) with logistics and payment datasets into a 9-relationship Star Schema model using automated Power Query ETL pipelines. Built an executive Excel dashboard tracking 4.10M in delivered revenue, 1.52M contribution margin, and a 6.29% refusal rate, uncovering critical operational bottlenecks—such as a 23.02% refusal rate with specific couriers and 10.57% on COD orders—to improve fulfillment efficiency.</p>
+            </div>
+
+            {/* 5. Excel Project 3 */}
+            <div className="project">
+                <a href="https://github.com/HebaGenidy/walmart-retail-sales-forecasting-analysis.git" target="_blank" rel="noreferrer"><img src={Walmart} className="zoom" alt="thumbnail" width="100%"/></a>
+                <a href="https://github.com/HebaGenidy/walmart-retail-sales-forecasting-analysis.git" target="_blank" rel="noreferrer"><h2>Walmart Retail Sales Performance & Forecasting Dashboard</h2></a>
+                <p>Cleaned, merged, and standardized multi-table Walmart retail datasets ($6.74B total sales across 2010–2012), integrating holiday flags, store types (A, B, C), and macroeconomic indicators (CPI, Unemployment). Modeled time-series sales trends, seasonal holiday peaks, and confidence-bounded revenue forecasts in Excel with interactive Year, Holiday, and Store Type slicers to support inventory and regional sales planning.</p>
+            </div>
+
+            {/* Existing Web / Graduation Projects */}
             <div className="project">
                 <a href="https://github.com/Abdullah-Badawy1/Mongez.git" target="_blank" rel="noreferrer"><img src={Mongez} className="zoom" alt="thumbnail" width="100%"/></a>
                 <a href="https://github.com/Abdullah-Badawy1/Mongez.git" target="_blank" rel="noreferrer"><h2>Mongez - Home Services Platform</h2></a>
                 <p>A responsive home services platform built with React, Flutter, and Django REST Framework. Developed modern user interfaces, integrated REST APIs, and collaborated on a complete full-stack graduation project awarded Excellent.</p>
             </div>
-            <div className="project">
-                <a href="https://github.com/HebaGenidy/shopilo-webapp.git" target="_blank" rel="noreferrer"><img src={Shopilo} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/HebaGenidy/shopilo-webapp.git" target="_blank" rel="noreferrer"><h2>Shopilo E-Commerce Platform</h2></a>
-                <p>Developed a responsive e-commerce website featuring authentication, user profiles, shopping cart functionality, and a clean user experience using Django and Tailwind CSS.</p>
-            </div>
-            <div className="project">
-                <a href="https://github.com/AbdullahAshraff/learning-system.git" target="_blank" rel="noreferrer"><img src={Basatha} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/AbdullahAshraff/learning-system.git" target="_blank" rel="noreferrer"><h2>Learning Management System</h2></a>
-                <p>Built an interactive learning platform using React.js, Node.js, MongoDB, and Tailwind CSS with authentication, responsive design, and API integration.</p>
-            </div>
-            <div className="project">
-                <a href="https://github.com/HebaGenidy/crypto_messenger.git" target="_blank" rel="noreferrer"><img src={crypto} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/HebaGenidy/crypto_messenger.git" target="_blank" rel="noreferrer"><h2>Crypto Messenger</h2></a>
-                <p>Developed a secure real-time messaging application using Flask and Firebase with a three-layer encryption system. Messages are encrypted using Caesar Cipher, Vigenère Cipher, and AES-128 before being stored in Firebase, then decrypted securely upon delivery.</p>
-            </div>
-             <div className="project">
-                <a href="https://github.com/yujisatojr/multi-reg-analysis" target="_blank" rel="noreferrer"><img src={Protofoilo} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/yujisatojr/multi-reg-analysis" target="_blank" rel="noreferrer"><h2>Personal Portfolio</h2></a>
-                <p>Designed and developed a responsive personal portfolio using React.js to showcase my projects, technical skills, and professional experience with a clean and modern user interface.</p>
-            </div>
-            <div className="project">
-                <a href="https://github.com/HebaGenidy/E-commerce.git" target="_blank" rel="noreferrer"><img src={store} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/HebaGenidy/E-commerce.git" target="_blank" rel="noreferrer"><h2>E-Commerce Frontend</h2></a>
-                <p>Built a responsive shopping interface using React.js with reusable components, responsive layouts, and modern frontend practices..</p>
-            </div>
-            <div className="project">
-                <a href="https://github.com/HebaGenidy/W3Clone.git" target="_blank" rel="noreferrer"><img src={W3} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/HebaGenidy/W3Clone.git" target="_blank" rel="noreferrer"><h2>W3Schools Clone</h2></a>
-                <p>Developed a fully responsive clone of the W3Schools homepage using HTML5 and CSS3. Focused on recreating the original layout, responsive design, typography, navigation, and visual styling while following modern web development best practices.</p>
-            </div>
-            <div className="project">
-                <a href="https://github.com/mai-xe7/Java_Project.git" target="_blank" rel="noreferrer"><img src={css} className="zoom" alt="thumbnail" width="100%"/></a>
-                <a href="https://github.com/mai-xe7/Java_Project.git" target="_blank" rel="noreferrer"><h2>Interactive CSS Image Editor</h2></a>
-                <p>Developed an interactive web application using HTML, CSS, and JavaScript that allows users to customize an image in real time by adjusting width, border radius, padding, blur effects, and colors through dynamic sliders and color pickers.</p>
-            </div>
+
         </div>
     </div>
     );

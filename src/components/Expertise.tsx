@@ -6,12 +6,25 @@ import {
 } from "@fortawesome/free-brands-svg-icons";
 
 import {
+  faChartLine,
   faDiagramProject,
   faServer
 } from "@fortawesome/free-solid-svg-icons";
 import Chip from '@mui/material/Chip';
 // @ts-ignore
 import '../assets/styles/Expertise.scss';
+
+const labelsData = [
+  "Microsoft Excel",
+  "Power BI",
+  "SQL",
+  "Python",
+  "Power Query",
+  "DAX",
+  "Data Cleaning",
+  "Data Visualization",
+  "KPI Tracking",
+];
 
 const labelsFirst = [
   "React",
@@ -47,6 +60,18 @@ function Expertise() {
         <div className="skills-container">
             <h1>Expertise</h1>
             <div className="skills-grid">
+                <div className="skill">
+                    <FontAwesomeIcon icon={faChartLine} size="3x"/>
+                    <h3>Data Analysis & BI</h3>
+                    <p>I transform raw data into actionable business insights through interactive dashboards, automated reporting, and statistical analysis. I specialize in data cleaning, data modeling, DAX calculations, and tracking key performance indicators (KPIs) to support data-driven decision-making.</p>
+                    <div className="flex-chips">
+                        <span className="chip-title">Tech stack:</span>
+                        {labelsData.map((label, index) => (
+                            <Chip key={index} className='chip' label={label} />
+                        ))}
+                    </div>
+                </div>
+
                 <div className="skill">
                     <FontAwesomeIcon icon={faReact} size="3x"/>
                     <h3>Frontend Development</h3>

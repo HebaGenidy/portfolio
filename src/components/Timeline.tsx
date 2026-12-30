@@ -18,7 +18,64 @@ function Timeline() {
   <VerticalTimelineElement
     data-aos="fade-up"
     className="vertical-timeline-element--work"
-    date="Oct. 2025 - Present"
+    date="Nov. 2026 - Present"
+    iconStyle={{ background: '#ec4b8e', color: '#fff' }}
+    icon={<FontAwesomeIcon icon={faBriefcase} />}
+  >
+    <h3 className="vertical-timeline-element-title">
+      Research Community Member
+    </h3>
+
+    <h4 className="vertical-timeline-element-subtitle">
+      451 Alliance (451 Research & S&P Global Market Intelligence)
+    </h4>
+
+    <p>
+      Contributing to global IT benchmark studies, quantitative market research insights, and data analytics and enterprise technology trend evaluations.
+    </p>
+  </VerticalTimelineElement>
+
+  <VerticalTimelineElement
+    className="vertical-timeline-element--work"
+    date="Oct. 2026 - Feb. 2027"
+    iconStyle={{ background: '#ec4b8e', color: '#fff' }}
+    icon={<FontAwesomeIcon icon={faBriefcase} />}
+  >
+    <h3 className="vertical-timeline-element-title">
+      Data Analysis Trainee (Diploma Program)
+    </h3>
+
+    <h4 className="vertical-timeline-element-subtitle">
+      EraaSoft
+    </h4>
+
+    <p>
+      Completed intensive hands-on training in Business Intelligence, Star Schema data modeling, ETL workflows, Power BI, and advanced Excel analytics, building executive dashboards across banking, retail, and marketing domains.
+    </p>
+  </VerticalTimelineElement>
+
+  <VerticalTimelineElement
+    className="vertical-timeline-element--work"
+    date="Oct. 2026 - Dec. 2026"
+    iconStyle={{ background: '#ec4b8e', color: '#fff' }}
+    icon={<FontAwesomeIcon icon={faBriefcase} />}
+  >
+    <h3 className="vertical-timeline-element-title">
+      Data Analyst Intern
+    </h3>
+
+    <h4 className="vertical-timeline-element-subtitle">
+      Elevvo
+    </h4>
+
+    <p>
+      Performed end-to-end data cleaning, Power Query transformations, and exploratory data analysis on large retail sales datasets to uncover seasonal demand fluctuations and store-level performance gaps.
+    </p>
+  </VerticalTimelineElement>
+
+  <VerticalTimelineElement
+    className="vertical-timeline-element--work"
+    date="Oct. 2025 - Oct. 2026"
     iconStyle={{ background: '#ec4b8e', color: '#fff' }}
     icon={<FontAwesomeIcon icon={faBriefcase} />}
   >
@@ -31,7 +88,7 @@ function Timeline() {
     </h4>
 
     <p>
-      Managing projects, coordinating teams, planning project workflows, and contributing to social entrepreneurship initiatives.
+      Conducted market research, feasibility tracking, and KPI monitoring while coordinating multidisciplinary teams for community entrepreneurship initiatives.
     </p>
   </VerticalTimelineElement>
 
@@ -42,7 +99,7 @@ function Timeline() {
     icon={<FontAwesomeIcon icon={faBriefcase} />}
   >
     <h3 className="vertical-timeline-element-title">
-      Full Stack Web Development Intern
+      Web Development Intern
     </h3>
 
     <h4 className="vertical-timeline-element-subtitle">
@@ -50,7 +107,7 @@ function Timeline() {
     </h4>
 
     <p>
-      Developed full-stack web applications using Django, PostgreSQL, and REST APIs while collaborating with frontend developers.
+      Integrated PostgreSQL relational databases with Python/Django back-end systems and RESTful APIs to query, manage, and render structured data in administrative dashboards.
     </p>
   </VerticalTimelineElement>
 
@@ -61,7 +118,7 @@ function Timeline() {
     icon={<FontAwesomeIcon icon={faBriefcase} />}
   >
     <h3 className="vertical-timeline-element-title">
-      Front-End Developer
+      Back-End Developer & Web Systems Support
     </h3>
 
     <h4 className="vertical-timeline-element-subtitle">
@@ -69,18 +126,18 @@ function Timeline() {
     </h4>
 
     <p>
-      Built responsive web interfaces, improved website performance, and collaborated with designers and backend developers.
+      Maintained production web applications, resolved database and server-side issues to ensure data integrity, and tracked user flow and e-commerce platform performance.
     </p>
   </VerticalTimelineElement>
 
   <VerticalTimelineElement
     className="vertical-timeline-element--work"
-    date="Apr. 2024 - Oct. 2024"
+    date="Jun. 2024 - Oct. 2024"
     iconStyle={{ background: '#ec4b8e', color: '#fff' }}
     icon={<FontAwesomeIcon icon={faBriefcase} />}
   >
     <h3 className="vertical-timeline-element-title">
-      React Web Developer Trainee
+      Software Development Forward Program Graduate
     </h3>
 
     <h4 className="vertical-timeline-element-subtitle">
@@ -88,7 +145,7 @@ function Timeline() {
     </h4>
 
     <p>
-      Built responsive React applications and integrated REST APIs while following modern frontend development practices.
+      Completed intensive training in JavaScript, TypeScript, REST API data consumption, and Agile project collaboration.
     </p>
   </VerticalTimelineElement>
 
